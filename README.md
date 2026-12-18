@@ -4,9 +4,17 @@
 
 I build tools that help teams check the numbers behind a decision and trace how an AI system reached a result.
 
-**[Watch a 40-second data quality demo](https://github.com/fpvjohnt/pumpkin-number-checker/releases/download/v0.1/pumpkin-labs-demo.mp4)** · [View the example queries](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/examples/sql)
+## Featured project · Relay AI Operations Command Center
 
-## Selected projects
+**[Launch the live demo](https://fpvjohnt.github.io/relay-ai-command-center/)** · [Source code](https://github.com/fpvjohnt/relay-ai-command-center) · [Tests](https://github.com/fpvjohnt/relay-ai-command-center/tree/main/tests)
+
+Try five workflows in your browser without an account or API key. For a quick test, choose **Run workflow → Invoice processing**, remove the total and run it. Then retry with the complete sample and approve the result. Run history shows the original failure and the corrected submission.
+
+[![Relay dashboard with workflow volume, review queue and recent runs](https://raw.githubusercontent.com/fpvjohnt/relay-ai-command-center/main/preview1440.png)](https://fpvjohnt.github.io/relay-ai-command-center/)
+
+## More projects
+
+**[Watch a 40-second data quality demo](https://github.com/fpvjohnt/pumpkin-number-checker/releases/download/v0.1/pumpkin-labs-demo.mp4)** · [View the example queries](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/examples/sql)
 
 | Project | What it does | Where to look |
 | --- | --- | --- |
