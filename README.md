@@ -12,6 +12,18 @@ Try five workflows in your browser without an account or API key. For a quick te
 
 [![Relay dashboard with workflow volume, review queue and recent runs](https://raw.githubusercontent.com/fpvjohnt/relay-ai-command-center/main/preview1440.png)](https://fpvjohnt.github.io/relay-ai-command-center/)
 
+## Atlas retail analytics
+
+**Where should a retail operations team investigate first?** I built a dashboard using one million fictional transactions. Annual sales grew 11.7%, yet four of five regions missed the service target. I’d start with the West, where 94.13% of issues were resolved on time against a 95% goal.
+
+The dashboard keeps receipts and support tickets separate so a single sale never gets counted twice because of multiple tickets. The project includes 17 Python tests and six browser tests.
+
+## Atlas data pipeline
+
+**What happens when a load stops at 40%?** I built a recovery exercise with 10,000 synthetic records. The worker saves its progress, resumes at record 4,001 and checks every recovered record against the source before publishing. A reporting team can see the gap while recovery is underway.
+
+Built with Python, PostgreSQL, Airflow and dbt. The recovery examples and automated checks run against local test data.
+
 ## More projects
 
 **[Watch a 40-second data quality demo](https://github.com/fpvjohnt/pumpkin-number-checker/releases/download/v0.1/pumpkin-labs-demo.mp4)** · [View the example queries](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/examples/sql)
