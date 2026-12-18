@@ -1,16 +1,20 @@
-## Hi there 👋
+# John Tapia
 
-<!--
-**fpvjohnt/fpvjohnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI operations · Analytics engineering · Data quality**
 
-Here are some ideas to get you started:
+I build tools that help teams check the numbers behind a decision and trace how an AI system reached a result.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Watch a 40-second data quality demo](https://github.com/fpvjohnt/pumpkin-number-checker/releases/download/v0.1/pumpkin-labs-demo.mp4)** · [View the example queries](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/examples/sql)
+
+## Selected projects
+
+| Project | What it does | Where to look |
+| --- | --- | --- |
+| [Metric verification](https://github.com/fpvjohnt/pumpkin-number-checker) | Checks a dashboard or AI claim against raw BigQuery data. A second calculation helps distinguish a bad claim from a problem in the query. | [Python tests](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/tests) |
+| [MCP orchestrator](https://github.com/fpvjohnt/MessiOrchestrator) | Routes a request to specialized tools, combines their results and checks service health. | [TypeScript router](https://github.com/fpvjohnt/MessiOrchestrator/blob/main/src/router.ts) · [Regression suite](https://github.com/fpvjohnt/MessiOrchestrator/blob/main/regression.mjs) |
+| [Housing market dashboard](https://github.com/fpvjohnt/Real-Estate-Market) | Combines local housing data and mortgage rates to compare trends across five Southern California ZIP codes. | [Python pipeline](https://github.com/fpvjohnt/Real-Estate-Market/blob/main/scripts/run_re.py) |
+| [SQL Server tools](https://github.com/fpvjohnt/SQLMCP) | Exposes schema inspection, query execution and database monitoring through the Model Context Protocol (MCP). | [Tool reference](https://github.com/fpvjohnt/SQLMCP/blob/main/TOOLS_REFERENCE.md) |
+
+## A closer look at data quality
+
+A dashboard can display a plausible number even when a field is aggregated incorrectly. In the [Austin bikeshare example](https://github.com/fpvjohnt/pumpkin-number-checker/tree/main/examples), I compare a reported total against source records and recompute it independently. The demo includes a deliberately incorrect claim so reviewers can see how a mismatch is reported.
